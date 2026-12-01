@@ -11,8 +11,23 @@ import Footer from "@/components/footer/Footer";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Hrushikesh - Web Developer",
-  description: "Aavula Hrushikesh - Web Developer",
+  metadataBase: new URL("https://hrushikeshaavula.com"),
+  title: "Hrushikesh Aavula | Full-Stack Developer",
+  description: "Explore Hrushikesh Aavula’s portfolio, showcasing full-stack engineering, AI-powered solutions, innovative projects, and professional experience.",
+  authors: [{ name: "Hrushikesh Aavula" }],
+  alternates: { canonical: "/" },
+  openGraph: {
+    type: "website",
+    siteName: "Hrushikesh Aavula",
+    title: "Hrushikesh Aavula | Full-Stack Developer",
+    description: "Turning ideas into intelligent digital products through full-stack engineering and applied AI.",
+    url: "/",
+  },
+  twitter: {
+    card: "summary",
+    title: "Hrushikesh Aavula | Full-Stack Developer",
+    description: "Turning ideas into intelligent digital products through full-stack engineering and applied AI.",
+  },
 };
 
 export default function RootLayout({
