@@ -47,6 +47,59 @@
     --project-accent: #24675d;
 }
 
+.panel[data-project="ol-react"] {
+    --project-accent: #ffffff;
+}
+
+.mapPreview {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1262 / 583;
+    overflow: hidden;
+    background:
+        repeating-linear-gradient(20deg, transparent 0 56px, var(--button-edge) 57px 60px, transparent 61px 90px),
+        repeating-linear-gradient(110deg, transparent 0 70px, var(--button-edge) 71px 75px, transparent 76px 120px),
+        var(--button-fog);
+}
+
+.mapArea {
+    position: absolute;
+    inset: 18% 22% 22% 30%;
+    border: 1px solid var(--project-link-color);
+    border-radius: 35% 55% 25% 40%;
+    background: color-mix(in srgb, var(--project-accent) 23%, transparent);
+    transform: rotate(-15deg);
+}
+
+.mapRoute {
+    position: absolute;
+    inset: 42% 15% 25% 18%;
+    border-top: 2px dashed var(--project-link-color);
+    transform: rotate(-20deg);
+}
+
+.mapMarker {
+    position: absolute;
+    left: 25%;
+    top: 60%;
+    width: 12px;
+    height: 12px;
+    border: 3px solid var(--project-link-color);
+    border-radius: 50%;
+    background: var(--background);
+    box-shadow: 0 0 0 5px var(--button-sheen);
+}
+
+.mapMarker:nth-of-type(2) {
+    left: 53%;
+    top: 40%;
+}
+
+.mapMarker:nth-of-type(3) {
+    left: 77%;
+    top: 26%;
+}
+
 .panel p {
     color: var(--text-secondary-color);
     max-width: 75ch;
